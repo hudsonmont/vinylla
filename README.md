@@ -1,6 +1,6 @@
 # Vinylla
 
-Player de música para Windows que imita um toca-discos, com filtro de som analógico (chiado, estalos e calor). Toca os arquivos do seu PC.
+Player de música para Windows que imita um toca-discos, com filtro de som analógico (chiado, estalos e calor). Toca os arquivos do seu PC e CDs de áudio.
 
 ![Tela do Vinylla tocando um disco](tela.jpg)
 
@@ -24,6 +24,13 @@ O resultado tem de ser igual ao do arquivo `.sha256` da mesma publicação.
 
 ## Privacidade
 
-O app não coleta dados. Ele só usa a internet quando você clica em **Ajuda → Verificar atualização**.
+O app não coleta dados. Ele usa a internet só nestes casos:
+
+- **Ajuda → Verificar atualização** pergunta ao GitHub qual é a versão mais nova.
+- **Nomes do CD:** o app envia ao [MusicBrainz](https://musicbrainz.org) o índice do disco (onde cada faixa começa e acaba) e o nome do app, com a versão e o link de download. Se houver capa, o app a pede ao [Cover Art Archive](https://coverartarchive.org), que guarda as imagens no Internet Archive; esse pedido leva o código do álbum achado. Esses sites veem o seu endereço IP e podem registrar o pedido.
+
+A busca de nomes acontece quando você a pede no menu **Arquivo**. Ela só fica automática se você aceitar, na pergunta que aparece no primeiro CD, e dá para desligar no mesmo menu.
+
+Os nomes e as capas ficam só no seu PC.
 
 Este repositório tem só os instaladores. O código não é público.
